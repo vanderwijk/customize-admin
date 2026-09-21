@@ -4,8 +4,8 @@ Author URI: https://vanderwijk.com/
 Donate link: https://www.paypal.me/vanderwijk
 Tags: custom, logo, login, dashboard, css
 Requires at least: 3.5
-Tested up to: 7.0
-Stable tag: 1.9.8
+Tested up to: 7.1
+Stable tag: 1.9.9
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -13,17 +13,17 @@ With this plugin you can use customize the appearance of the WordPress login pag
 
 == Description ==
 
-Customize Admin is a powerful WordPress plugin that puts you in control of your website's login page and dashboard layout. With its intuitive features, you can effortlessly tailor the look and feel of your WordPress login page and dashboard, creating a seamless and branded experience for your users.
+Customize Admin is a powerful WordPress plugin that puts you in control of your website's login page and dashboard layout. With its intuitive features, you can effortlessly tailor the look and feel of your admin area to match your brand identity.
 
 Key Features:
 
-**Personalized Login Screen:** Easily upload your custom image or logo to the login screen and define the link associated with the logo. Take your brand identity to the forefront and leave a lasting impression on your visitors from the very first interaction.
+**Personalized Login Screen:** Easily upload your custom image or logo to the login screen and define the link associated with the logo. Take your brand identity to the forefront and leave a lasting impression on your users.
 
-**Streamlined HTML:** Trim down and fine-tune your website's HTML source code by selectively removing meta tags from the head section. Enjoy better control over your site's code and optimize it for improved performance and SEO.
+**Streamlined HTML:** Trim down and fine-tune your website's HTML source code by selectively removing meta tags from the head section. Enjoy better control over your site's code and optimize it for a cleaner, more efficient front-end experience.
 
-**Dashboard Widget Management:** Take charge of your dashboard widgets! Customize Admin enables you to disable selected widgets, allowing you to declutter and streamline your WordPress dashboard effortlessly.
+**Dashboard Widget Management:** Take charge of your dashboard widgets! Customize Admin enables you to disable selected widgets, allowing you to declutter and streamline your WordPress dashboard environment.
 
-Want to see the magic of Customize Admin in action? Check out the [plugin homepage](http://www.vanderwijk.com/wordpress/wordpress-customize-admin-plugin/) for more information and an enlightening screencast video that showcases the plugin's capabilities.
+Want to see the magic of Customize Admin in action? Check out the [plugin homepage](http://www.vanderwijk.com/wordpress/wordpress-customize-admin-plugin/) for more information and an enlightening overview.
 
 == Screenshots ==
 
@@ -41,15 +41,18 @@ If you have manage options rights you will see the new Custom Admin Settings men
 
 == Frequently Asked Questions ==
 
-= Why did you make another admin logo plugin?  =
+= Why did you make another admin logo plugin? =
 
 There are already quite a few plugins that offer similar functionality, but the fact that my plugin uses the WordPress Media Library makes it super easy to upload and edit your own logo.
 
-I also am not aware of any other plugins that allow you to specify a clickthrough url for the logo. 
+I also am not aware of any other plugins that allow you to specify a clickthrough url for the logo.
 
 Finally, this plugin is ready to be localized. All you have to do is to use the POT file for translating.
 
 == Changelog ==
+
+= 1.9.9 =
+WordPress v7.1 compatibility tested.
 
 = 1.9.8 =
 WordPress v7.0 compatibility tested.
@@ -91,7 +94,7 @@ Changed the default css for the logo image from `background-size: auto auto` to 
 Fixed a conflict with the theme customizer, thank you Freddy for reporting this.
 
 = 1.7.2 =
-Added sanitize_hex_color to color picker field to prevent logged-in users from saving anything else than a HEX color value. Thanks to Dan at [Wordfence](https://www.wordfence.com/) for alerting me to this potential issue.
+Added sanitize_hex_color to color picker field to prevent logged-in users from saving anything else than a HEX color value. Thanks to Dan at [Wordfence](https://www.wordfence.com/) for alerting me.
 
 = 1.7.1 =
 Updated the nl_NL translation file
@@ -109,9 +112,9 @@ WordPress 3.8 compatibility fixes
 Added an option for removing the RSS feed links from the head section of the html source.
 
 = 1.6 =
-The Customize Admin plugin now includes the possibility to select a background color for the login screen by using the color picker and you can now also add custom CSS code to style the WordPress login screen.
+The Customize Admin plugin now includes the possibility to select a background color for the login screen by using the color picker and you can now also add custom CSS code to style the WordPress dashboard.
 
-= 1.5.1 = 
+= 1.5.1 =
 Changed get_bloginfo('siteurl') to get_bloginfo('url') to prevent notices from being displayed on the login screen when debug is enabled.
 
 = 1.5 =
