@@ -4,8 +4,8 @@ Author URI: https://vanderwijk.com/
 Donate link: https://www.paypal.me/vanderwijk
 Tags: custom, logo, login, dashboard, css
 Requires at least: 3.5
-Tested up to: 7.1
-Stable tag: 1.9.9
+Tested up to: 7.2
+Stable tag: 1.10.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -50,6 +50,9 @@ I also am not aware of any other plugins that allow you to specify a clickthroug
 Finally, this plugin is ready to be localized. All you have to do is to use the POT file for translating.
 
 == Changelog ==
+
+= 1.10.0 =
+WordPress v7.2 compatibility tested.
 
 = 1.9.9 =
 WordPress v7.1 compatibility tested.
